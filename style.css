@@ -26,7 +26,7 @@ h3{
 
 /*title firt letters yling*/
 
-h3::fir-letter{
+h3::first-letter{
     font-size: 1.5em;
     color: #ff6600;
 }
